@@ -1,0 +1,28 @@
+trackflow-logistics/
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+├── includes/
+│   ├── header.php
+│   └── footer.php
+│
+├── index.php
+├── about.php
+├── services.php
+├── fleet.php
+├── warehousing.php
+├── tracking.php
+├── technology.php
+├── industries.php
+├── news.php
+├── sustainability.php
+├── careers.php
+├── contact.php
+├── faq.php
+├── partners.php
+├── safety.php
+└── README.md
